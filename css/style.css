@@ -70,41 +70,8 @@ h2 {
   font-size: 2rem;
 }
 
-/* Page d'accueil : une seule colonne sur mobile (Grid) */
-.accueil {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.25rem;
-  padding: 1rem;
-  animation: apparition 1s;
-}
-
-/* Photo centrée sur mobile */
-.accueil figure {
-  margin: 0;
-  text-align: center;
-}
-
-/* Les blocs : texte centré verticalement (Flexbox) + survol */
-.accueil p {
-  display: flex;
-  align-items: center;
-  margin: 0;
-  padding: 1.25rem;
-  background-color: var(--bleu-fonce);
-  color: white;
-  border: 2px solid var(--peche);
-  border-radius: 20px;
-  transition: transform 0.3s;
-}
-
-.accueil p:hover {
-  transform: scale(1.03);
-}
-
 /* Images fluides */
 img {
-  width: 250px;
   max-width: 100%;
   height: auto;
   border: 4px solid var(--peche);
@@ -156,22 +123,5 @@ footer {
 
   header li {
     margin: 0.9rem;
-  }
-
-  /* Accueil : photo à gauche, blocs à droite */
-  .accueil {
-    grid-template-columns: 1fr 2fr;
-    gap: 1.25rem 1.875rem;
-    padding: 4rem;
-  }
-
-  .accueil figure {
-    grid-column: 1;
-    grid-row: 1 / 4;
-    text-align: left;
-  }
-
-  .accueil p {
-    padding: 1.875rem;
   }
 }
