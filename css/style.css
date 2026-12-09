@@ -99,6 +99,23 @@ footer {
   }
 }
 
+/* Menu mobile : bouton et menu caché */
+.hidden {
+  display: none;
+}
+
+#menu-btn {
+  align-self: flex-start;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--peche);
+  color: var(--bleu-fonce);
+  font-size: 1.125rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+}
+
 /* ===== Écrans tablette et ordinateur : à partir de 768px ===== */
 @media (min-width: 768px) {
   /* Header : nom à gauche, menu à droite en ligne */
@@ -124,4 +141,43 @@ footer {
   header li {
     margin: 0.9rem;
   }
+
+  /* Le bouton disparaît et le menu est toujours visible */
+  #menu-btn {
+    display: none;
+  }
+
+  header nav.hidden {
+    display: block;
+  }
+
+  /* Le bouton Mode sombre est écarté du menu */
+  #theme-btn {
+    margin-left: 2rem;
+  }
+}
+
+/* Mode sombre : couleurs changées quand le body a la classe sombre */
+body.sombre {
+  background-color: #1b2a33;
+  color: white;
+}
+
+body.sombre header,
+body.sombre footer {
+  background-color: #0f1a20;
+}
+
+body.sombre img {
+  border-color: var(--orange);
+}
+
+#theme-btn {
+  padding: 0.5rem 1rem;
+  background-color: var(--peche);
+  color: var(--bleu-fonce);
+  font-size: 1.125rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
 }
