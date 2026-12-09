@@ -80,12 +80,15 @@
     padding: 1.875rem;
   }
 
+  .affiches {
+    gap: 4rem;
+  }
+}
+
+/* ===== À partir de 1000px : assez de place pour deux colonnes ===== */
+@media (min-width: 1000px) {
   /* L'affiche s'étend sur deux colonnes */
   .grid-projets .projet-large {
     grid-column: 1 / 3;
-  }
-
-  .affiches {
-    gap: 4rem;
   }
 }
