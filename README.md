@@ -1,6 +1,6 @@
 # Portfolio de Léa Pauwels
 
-Portfolio réalisé dans le cadre du DEUST Webmaster et Métiers de l'Internet (IUT de Calais).
+Portfolio réalisé dans le cadre du DEUST Webmaster et Métiers de l'Internet (FCU de Calais).
 
 ## Description
 
