@@ -34,8 +34,10 @@ main > ul:hover {
   transform: scale(1.03);
 }
 
-/* Liens en blanc : contraste suffisant sur le fond bleu foncé */
+/* Liens en blanc et plus hauts : zone cliquable assez grande pour un doigt */
 main a {
+  display: inline-block;
+  padding: 0.5rem 0;
   color: white;
 }
 
