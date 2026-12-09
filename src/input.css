@@ -1,6 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600&display=swap");
 @import "tailwindcss";
 
-/* Ton design system : couleurs et polices (crée les classes bg-…, text-…, font-…) */
 @theme {
   --color-bleu-fonce: #2f5a6e;
   --color-peche: #ecad87;
@@ -10,17 +10,38 @@
   --font-texte: "Lato", sans-serif;
 }
 
-/* Apparence par défaut des balises (Tailwind remet tout à zéro) */
+@utility zoom-leger {
+  transform: scale(1.03);
+}
+
 @layer base {
   h2 {
-    @apply font-titre text-2xl font-semibold;
-  }
-
-  h3 {
-    @apply font-titre text-xl font-semibold;
+    @apply font-titre text-2xl font-semibold mb-6;
   }
 
   ul {
     @apply list-disc pl-6;
+  }
+}
+
+@layer components {
+  .lien-menu {
+    @apply inline-block font-titre text-xl font-semibold text-peche transition-colors hover:text-white;
+  }
+
+  .bloc {
+    @apply rounded-[20px] border-2 border-peche p-6 transition-transform hover:scale-[1.03] md:p-8;
+  }
+
+  .bloc-sombre {
+    @apply bg-bleu-fonce text-white;
+  }
+
+  .bloc-sombre h2 {
+    @apply text-peche;
+  }
+
+  .bloc-clair {
+    @apply bg-white text-bleu-fonce;
   }
 }

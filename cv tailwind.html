@@ -4,12 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CV - Léa Pauwels</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="dist/output.css" />
   </head>
   <body class="font-texte text-lg text-bleu-fonce">
@@ -23,34 +17,10 @@
         <ul
           class="flex list-none flex-col gap-4 p-0 md:flex-row md:items-center md:justify-between"
         >
-          <li>
-            <a
-              href="index.html"
-              class="inline-block font-titre text-xl font-semibold text-peche transition-colors hover:text-white"
-              >Accueil</a
-            >
-          </li>
-          <li>
-            <a
-              href="cv.html"
-              class="inline-block font-titre text-xl font-semibold text-peche transition-colors hover:text-white"
-              >CV</a
-            >
-          </li>
-          <li>
-            <a
-              href="projets.html"
-              class="inline-block font-titre text-xl font-semibold text-peche transition-colors hover:text-white"
-              >Projets</a
-            >
-          </li>
-          <li>
-            <a
-              href="contact.html"
-              class="inline-block font-titre text-xl font-semibold text-peche transition-colors hover:text-white"
-              >Contact</a
-            >
-          </li>
+          <li><a href="index.html" class="lien-menu">Accueil</a></li>
+          <li><a href="cv.html" class="lien-menu">CV</a></li>
+          <li><a href="projets.html" class="lien-menu">Projets</a></li>
+          <li><a href="contact.html" class="lien-menu">Contact</a></li>
         </ul>
       </nav>
     </header>
@@ -80,10 +50,8 @@
         </p>
       </div>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-bleu-fonce p-6 text-white transition-transform hover:scale-[1.03] md:p-8 lg:col-start-2 lg:row-start-2"
-      >
-        <h2 class="mb-6 text-peche">Formation</h2>
+      <section class="bloc bloc-sombre lg:order-2">
+        <h2>Formation</h2>
         <ul>
           <li>DEUST Webmaster, IUT de Calais (2026-2028)</li>
           <li>Remise à niveau PASS CNED (2025-2026)</li>
@@ -91,10 +59,8 @@
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-bleu-fonce p-6 text-white transition-transform hover:scale-[1.03] md:p-8 lg:col-start-2 lg:row-start-3"
-      >
-        <h2 class="mb-6 text-peche">Expériences professionnelles</h2>
+      <section class="bloc bloc-sombre lg:order-4">
+        <h2>Expériences professionnelles</h2>
         <ul>
           <li>Factrice La Poste - Berck (Nov 2025 - Déc 2025)</li>
           <li>Employée de DRIVE E.Leclerc - Étaples (Août 2025)</li>
@@ -102,10 +68,8 @@
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-bleu-fonce p-6 text-white transition-transform hover:scale-[1.03] md:p-8 lg:col-start-2 lg:row-start-4"
-      >
-        <h2 class="mb-6 text-peche">Compétences</h2>
+      <section class="bloc bloc-sombre lg:order-6">
+        <h2>Compétences</h2>
         <ul>
           <li>Adobe Illustrator (en cours)</li>
           <li>Adobe Premiere Pro (en cours)</li>
@@ -117,10 +81,8 @@
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-white p-6 text-bleu-fonce transition-transform hover:scale-[1.03] md:p-8 lg:col-start-1 lg:row-start-2"
-      >
-        <h2 class="mb-6">Coordonnées</h2>
+      <section class="bloc bloc-clair lg:order-1">
+        <h2>Coordonnées</h2>
         <ul>
           <li>E-mail : pwlsleapro@gmail.com</li>
           <li>Localisation : Côte d'Opale</li>
@@ -139,10 +101,8 @@
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-white p-6 text-bleu-fonce transition-transform hover:scale-[1.03] md:p-8 lg:col-start-1 lg:row-start-4"
-      >
-        <h2 class="mb-6">Savoirs</h2>
+      <section class="bloc bloc-clair lg:order-5">
+        <h2>Savoirs</h2>
         <ul>
           <li>Travail d'équipe</li>
           <li>Autonomie</li>
@@ -152,20 +112,16 @@
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-white p-6 text-bleu-fonce transition-transform hover:scale-[1.03] md:p-8 lg:col-span-2 lg:row-start-5"
-      >
-        <h2 class="mb-6">Langues</h2>
+      <section class="bloc bloc-clair lg:order-7 lg:col-span-2">
+        <h2>Langues</h2>
         <ul>
           <li>Français : langue maternelle</li>
           <li>Anglais : niveau professionnel</li>
         </ul>
       </section>
 
-      <section
-        class="rounded-[20px] border-2 border-peche bg-white p-6 text-bleu-fonce transition-transform hover:scale-[1.03] md:p-8 lg:col-start-1 lg:row-start-3"
-      >
-        <h2 class="mb-6">Centres d'intérêt</h2>
+      <section class="bloc bloc-clair lg:order-3">
+        <h2>Centres d'intérêt</h2>
         <ul>
           <li>Photographie</li>
           <li>Jeux vidéo</li>
