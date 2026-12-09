@@ -120,7 +120,10 @@ section ul {
   color: var(--bleu-fonce);
 }
 
+/* Liens plus hauts : zone cliquable assez grande pour un doigt */
 .coordonnees a {
+  display: inline-block;
+  padding: 0.5rem 0;
   color: var(--bleu-fonce);
 }
 
